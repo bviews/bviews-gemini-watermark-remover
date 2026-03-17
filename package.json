@@ -1,0 +1,15 @@
+{
+  "name": "bviews-gemini-watermark-remover",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "gemini-watermark-remover": "./cli.ts"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/pngjs": "^6.0.5"
+  }
+}
